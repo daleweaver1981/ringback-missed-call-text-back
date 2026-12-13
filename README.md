@@ -55,7 +55,7 @@ Or add the server to any MCP client:
 
 `how_ringback_works` and `estimate_missed_call_cost` link to Ringback pages (signup, setup guide, free calculator) on the site that sells Ringback, and the estimate shows how Ringback's price compares with one saved job. Links carry UTM tags (`utm_source=mcp`) so Ringback can count visits from MCP clients. There are no third-party affiliate links.
 
-Ringback (https://ringback.0xpi.com/) is made by 0xpi (Dale Weaver, sole proprietor). Support and setup: https://ringback.0xpi.com/help · Privacy: https://ringback.0xpi.com/privacy
+[Ringback](https://ringback.0xpi.com/?utm_source=github&utm_medium=referral&utm_campaign=ringback-202612-plugin-repo&utm_content=readme) is made by 0xpi (Dale Weaver, sole proprietor). Support and setup: [ringback.0xpi.com/help](https://ringback.0xpi.com/help?utm_source=github&utm_medium=referral&utm_campaign=ringback-202612-plugin-repo&utm_content=readme-help) · Privacy: https://ringback.0xpi.com/privacy
 
 ## License
 
