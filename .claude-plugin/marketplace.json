@@ -1,0 +1,11 @@
+{
+  "name": "ringback",
+  "owner": { "name": "Dale Weaver (0xpi)", "url": "https://ringback.0xpi.com/" },
+  "plugins": [
+    {
+      "name": "ringback-missed-call-text-back",
+      "source": "./",
+      "description": "Missed-call text-back for contractors: estimate missed-call cost from your own numbers, how Ringback works, and your own call log with a token."
+    }
+  ]
+}

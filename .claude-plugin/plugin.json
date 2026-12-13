@@ -1,0 +1,16 @@
+{
+  "name": "ringback-missed-call-text-back",
+  "displayName": "Ringback",
+  "description": "Missed-call text-back for contractors and home-service businesses. Estimate what missed calls cost from your own numbers (arithmetic shown), get the facts on how Ringback works (price and trial terms), and, with a personal access token, read your own missed calls and texts sent. Read-only.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Dale Weaver (0xpi)",
+    "url": "https://ringback.0xpi.com/"
+  },
+  "homepage": "https://ringback.0xpi.com/",
+  "repository": "https://github.com/daleweaver1981/ringback-missed-call-text-back",
+  "license": "MIT",
+  "keywords": ["missed-call", "text-back", "contractors", "hvac", "plumbing", "electrician", "home-services", "sms", "leads"],
+  "icon": ".claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://ringback.0xpi.com/privacy"
+}
