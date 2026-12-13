@@ -23,8 +23,10 @@ Account tools (need a personal Ringback access token, created by the business ow
 Claude Code:
 
 ```
-/plugin marketplace add daleweaver1981/ringback-missed-call-text-back
+/plugin install ringback-missed-call-text-back --marketplace daleweaver1981/ringback-missed-call-text-back
 ```
+
+On older Claude Code versions, run `/plugin marketplace add daleweaver1981/ringback-missed-call-text-back` first, then `/plugin install ringback-missed-call-text-back@ringback`.
 
 Or add the server to any MCP client:
 

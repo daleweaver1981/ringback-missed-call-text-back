@@ -1,6 +1,10 @@
 {
   "name": "ringback",
-  "owner": { "name": "Dale Weaver (0xpi)", "url": "https://ringback.0xpi.com/" },
+  "description": "Ringback's Claude plugin: missed-call text-back for contractors.",
+  "owner": {
+    "name": "Dale Weaver (0xpi)",
+    "url": "https://ringback.0xpi.com/"
+  },
   "plugins": [
     {
       "name": "ringback-missed-call-text-back",
